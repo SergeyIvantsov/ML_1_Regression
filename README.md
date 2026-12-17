@@ -1,6 +1,6 @@
 ML_1 Regression
 
-Ссылка на репозиторий github: https://github.com/SergeyIvantsov/ML_1_Regression
+Ссылка на репозиторий github: https://github.com/SergeyIvantsov/ML_1_Regression  
 Ccылка на streamlit: 
 
 В ходе работы был исследован датасет автомобилей и их стоимости, а также применены различные модели регрессии и 
